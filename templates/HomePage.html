@@ -1,0 +1,37 @@
+{% extends "HeaderFooter.html" %}
+{% block items %}
+    <div class="section grey lighten-3">
+        <div class="row container">
+            <h1 class="header center blue-grey-text text-darken-2">
+                Welcome To Orchard Commons!
+            </h1>
+        </div>
+    </div>
+    <div class="parallax-container" style="height: 40vh;">
+        <div class="parallax">
+            {% load static %}
+            <img src="{% static 'images/Orchard-Commons-Exterior.jpg' %}"  alt="Orchard Commons exterior">
+        </div>
+    </div>
+
+    <div class="section grey lighten-3">
+        <div class="row container">
+            <h3 class="center blue-grey-text text-darken-3">
+                Here you'll find information on events, see our meeting minutes and view budget information
+            </h3>
+        </div>
+    </div>
+
+    <div class="parallax-container" style="height: 40vh">
+        <div class="parallax">
+            {% load static %}
+            <img src="{% static 'images/Orchard-Commons-Exterior.jpg' %}" alt="Orchard Commons exterior" style="bottom: 50%">
+        </div>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            var elems = document.querySelectorAll('.parallax');
+            var instances = M.Parallax.init(elems, {responsiveThreshold: 0});
+        });
+    </script>
+{% endblock %}

@@ -1,0 +1,32 @@
+{% extends 'Containerizer.html' %}
+{% block content %}
+    <div class="row">
+        <div class="col l7 m8 s8">
+
+            <h2 class="deep-purple-text darken-4">Budget Chart</h2>
+            <div class="divider"></div>
+            {{ chart | safe }}
+        </div>
+        <div class="col l5 m4 s4">
+            <h2 class="deep-purple-text darken 4"> Event Table</h2>
+            <table>
+                <thead>
+                <tr>
+                    <th> Event</th>
+                    <th> Budget</th>
+                    <th> Organizer</th>
+                </tr>
+                </thead>
+                <tbody>
+                {% for item in items %}
+                    <tr>
+                        <td> {{ item.name }} </td>
+                        <td> ${{ item.budget }} </td>
+                        <td> {{ item.organizer }}</td>
+                    </tr>
+                {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+{% endblock %}

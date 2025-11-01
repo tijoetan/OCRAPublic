@@ -1,0 +1,31 @@
+{% extends 'Containerizer.html' %}
+{% block content %}
+    <div class="section">
+        <div class="row collection">
+            <span class="collection-header center"><h1> Meet Our Council! </h1></span>
+            {% for  member in members %}
+                <div class="col m6 l6 s12">
+                    <div class="card waves-effect z-depth-2 hoverable" style="border-radius: 20px;
+                width: 100%;
+                background: radial-gradient(circle at top left, rgba(255,195,69,0.3) 0%, rgba(255,158,74,0.2) 50%, rgba(255,120,94,0.1) 80%)">
+                        <div class="card-content">
+                            <span class="card-title"> {{ member.name }}  </span>
+                            <div class="row valign-wrapper">
+                                <div class="col s4 m5 l4">
+                                    {% load static %}
+                                    <img class="responsive-img circle"
+                                         src="{{ member.profile_photo.url }}"
+                                         alt="Member Pic"
+                                         style="">
+                                </div>
+                                <div class="col s12 m12 l12">
+                                    <p style="overflow: auto; max-height: 350px">{{ member.about_me }} </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+{% endblock %}

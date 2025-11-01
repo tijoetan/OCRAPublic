@@ -1,0 +1,11 @@
+{% extends 'Containerizer.html' %}
+{% block content %}
+    <div class="section">
+        <ol class="collection">
+            <span class="collection-header"><h1>View OCRA Meeting Minutes</h1></span>
+            {% for minute in minute_paths %}
+                <li><a href="./{{ minute.name }}" class="collection-item">{{ minute.name }}</a></li>
+            {% endfor %}
+        </ol>
+    </div>
+{% endblock %}

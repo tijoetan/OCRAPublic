@@ -1,0 +1,5 @@
+{%  extends "Containerizer.html" %}
+{% block content %}
+    <h1 class="deep-purple-text text-darken-4"> {{ event.name }}</h1>
+    {{ event.event_description|safe }}
+{% endblock %}

@@ -1,0 +1,141 @@
+<head>
+    <!DOCTYPE html>
+    <meta charset="UTF-8">
+    <title>OCRA Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    {% load static %}
+    <link rel="stylesheet" href="{% static "css/AdditionalStyles.css" %}">
+</head>
+<body>
+<svg display="none">
+    <defs>
+        <symbol id="ocra-logo">
+            <g transform="translate(0.000000,980.000000) scale(0.100000,-0.100000)"
+               fill="#FFFFFF" stroke="none">
+                <path d="M4510 9236 c-171 -34 -304 -65 -302 -71 1 -5 154 -283 339 -617 l337
+-607 85 -5 c48 -4 126 -10 174 -14 49 -4 90 -5 91 -2 2 3 -84 298 -190 655
+-107 358 -199 667 -204 688 -6 20 -14 37 -18 36 -4 -1 -144 -29 -312 -63z"/>
+                <path d="M5980 8471 c-206 -45 -384 -143 -529 -290 -115 -117 -160 -207 -131
+-260 35 -67 305 -79 503 -22 222 65 416 201 536 379 73 108 78 157 18 189 -49
+26 -284 29 -397 4z"/>
+                <path d="M4893 7500 c4 -134 7 -1679 7 -3433 l0 -3190 155 7 c86 4 161 9 169
+12 20 8 26 275 26 1177 l0 798 73 33 c100 45 292 156 414 237 64 43 103 64
+106 56 2 -7 113 -453 246 -992 134 -539 244 -986 247 -993 5 -16 225 96 278
+143 l35 30 -256 1033 -256 1033 144 147 c156 158 224 235 313 351 l56 73 0
+1618 0 1618 -23 15 c-55 36 -262 140 -371 187 -387 166 -791 258 -1220 277
+l-149 6 6 -243z m617 -146 c251 -50 489 -130 723 -241 l117 -56 0 -1442 0
+-1441 -87 -109 c-252 -319 -582 -598 -945 -799 l-68 -38 0 2084 0 2085 68 -9
+c37 -5 123 -20 192 -34z"/>
+                <path d="M4470 7714 c-273 -35 -574 -111 -822 -209 -130 -52 -404 -184 -485
+-235 l-33 -20 0 -2940 0 -2940 33 -20 c81 -51 355 -183 485 -235 172 -67 400
+-134 578 -169 144 -28 355 -56 421 -56 l43 0 0 160 c0 88 -3 160 -7 160 -5 0
+-69 7 -143 16 -331 38 -620 119 -937 261 l-123 55 0 2768 0 2768 113 50 c351
+159 622 231 1040 277 l57 6 0 160 0 159 -57 -1 c-32 -1 -105 -7 -163 -15z"/>
+                <path d="M6860 4310 c0 -1545 2 -2810 4 -2810 7 0 195 146 270 210 l76 65 0
+1517 0 1518 378 -2 377 -3 13 -90 c22 -161 26 -549 8 -725 -46 -436 -190 -878
+-401 -1235 l-45 -77 0 -276 1 -277 29 35 c17 19 69 90 117 157 735 1027 845
+2371 287 3508 -172 352 -402 666 -696 950 -119 116 -346 305 -404 338 -12 7
+-14 -379 -14 -2803z m446 1959 c239 -289 441 -664 557 -1036 l35 -113 -344 0
+-344 0 0 633 c0 600 1 631 18 611 9 -12 45 -55 78 -95z"/>
+                <path d="M2805 7029 c-662 -514 -1115 -1247 -1274 -2059 -49 -251 -56 -331
+-56 -660 0 -329 7 -409 56 -660 160 -821 619 -1559 1289 -2070 l95 -72 3 2523
+c3 2353 -1 3070 -17 3069 -3 -1 -46 -32 -96 -71z m-235 -2721 l-1 -2053 -35
+40 c-19 22 -73 90 -119 151 -325 428 -528 931 -601 1489 -24 179 -24 571 0
+750 78 597 299 1117 669 1577 43 54 80 98 83 98 2 0 4 -924 4 -2052z"/>
+            </g>
+        </symbol>
+    </defs>
+    {#    <use href="#ocra-logo"/>#}
+</svg>
+<div class="wrapper">
+    <nav>
+        <div class="nav-wrapper blue-grey lighten-1">
+            <ul class="right">
+                <li><a href="/meeting-minutes">Meeting Minutes</a>
+                <li><a href="/events">Events</a></li>
+                <li><a href="/people">Members</a></li>
+                <li><a href="/budget">Budget</a></li>
+                <li><a href="/contact-us">Contact Us</a></li>
+            </ul>
+            <span class="brand-logo" style="padding-left: 10px;">
+                <a href="/">
+                    <svg classxmlns="http://www.w3.org/2000/svg"
+                         width="60" height="60"
+                         viewBox="0 0 980 980">
+                        <use href="#ocra-logo"/>
+                     </svg>
+                </a>
+            </span>
+        </div>
+    </nav>
+    <main>
+        {% block items %}
+        {% endblock %}
+    </main>
+
+    <footer class="page-footer blue-grey darken-2">
+        <div class="container">
+            <div class="row">
+
+                <div class="col l6 s12">
+                    <svg xmlns="http://www.w3.org/2000/svg"
+                         width="80.000000pt" height="80.000000pt" viewBox="0 0 980.000000 980.000000"
+                         preserveAspectRatio="xMidYMid meet">
+                        <use href="#ocra-logo"/>
+                    </svg>
+
+                    <p class="grey-text text-lighten-4">OCRA is the building council for the Orchard Commons and the
+                        Ritsumaiken first year residences</p>
+                </div>
+                <div class="col l4 offset-l2 s12">
+                    <h5 class="white-text">Links</h5>
+                    <ul>
+                        <li><a class="grey-text text-lighten-3" href="https://www.instagram.com/ocraubc/">Instagram
+                            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                 stroke-linejoin="round"
+                                 class="material-icons">
+                                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+                            </svg>
+                        </a></li>
+                        <li><a class="grey-text text-lighten-3" href="mailto:ocra@ubcrha.ca"> Email
+                            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                 stroke-linejoin="round"
+                                 class="lucide lucide-mail">
+                                <rect width="20" height="16" x="2" y="4" rx="2"/>
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                            </svg>
+                            <br> ocra@ubcrha.ca
+                        </a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copyright" style="inner-">
+            <div class="container">
+                © 2024 OCRA
+            </div>
+        </div>
+    </footer>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+<script>
+    $(document).ready(function () {
+        $('.owl-carousel').owlCarousel({
+            loop: true,
+            margin: 10,
+            items: 1,
+            dots: true,
+        })
+    });
+</script>
+</body>

@@ -1,0 +1,48 @@
+main ul:not(.browser-default) > li {
+    list-style-type: disc;
+}
+
+[type="checkbox"]:not(:checked),
+[type="checkbox"]:checked {
+    opacity: revert;
+    position: revert;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    --file-line-width: 1000px;
+}
+
+main {
+    flex: 1 1 auto;
+}
+
+.wrapper {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+.owl-prev {
+    position: absolute;
+    top: 40%;
+    margin-left: -20px;
+    display: block; !important;
+    border: 0 solid black;
+
+}
+
+
+.parallax > img {
+    object-fit: cover;
+    width: 2000px;
+    height: 100vh;
+}
+
+.callout-icon::after {
+    content: ""; !important;
+}
+
+

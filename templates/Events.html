@@ -1,0 +1,24 @@
+{% extends 'Containerizer.html' %}
+{% block content %}
+    <div class="section" style="height: 950px">
+        <h2 class="deep-purple-text text-darken-4"> Upcoming Events</h2>
+        <div class="owl-carousel owl-theme orange lighten-4" style="height: 700px">
+            {% for event in planned_events %}
+                <div class="item">
+                    {{ event|safe }}
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+    <div class="divider"></div>
+    <div class="section" style="height: 950px;">
+        <h2 class="deep-purple-text text-darken-4"> Past events</h2>
+        <div class="owl-carousel owl-theme blue-grey lighten-4" style="height: 700px">
+            {% for event in occurred_events %}
+                <div class="item">
+                    {{ event|safe }}
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+{% endblock %}

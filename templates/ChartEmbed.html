@@ -1,0 +1,23 @@
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.js"></script>
+<canvas style="width: 100%" id="pie-chart"></canvas>
+
+<script>
+    const config = {
+        type: 'pie',
+        data: {
+            datasets: [{
+                data: {{ data | safe }},
+                backgroundColor: {{ colors | safe }},
+            }],
+            labels: {{ labels | safe }}
+        },
+        options: {
+            title: {
+                display: true,
+                text: "Budget Breakdown"
+            }
+        }
+    };
+        new Chart("pie-chart", config)
+
+</script>
